@@ -1166,10 +1166,10 @@
         "has_more_ratings": false
       },
       {
-        "entity_name": "Ho Chi Minh City Power Corporation",
+        "entity_name": "Southern Power Corporation",
         "entity_type": "",
-        "entity_id": "97012847",
-        "entity_url": "https://www.fitchratings.com/entity/ho-chi-minh-city-power-corporation-97012847",
+        "entity_id": "97062655",
+        "entity_url": "https://www.fitchratings.com/entity/southern-power-corporation-97062655",
         "ratings": [
           {
             "rating": "WD",
@@ -1184,10 +1184,10 @@
         "has_more_ratings": false
       },
       {
-        "entity_name": "Southern Power Corporation",
+        "entity_name": "Ho Chi Minh City Power Corporation",
         "entity_type": "",
-        "entity_id": "97062655",
-        "entity_url": "https://www.fitchratings.com/entity/southern-power-corporation-97062655",
+        "entity_id": "97012847",
+        "entity_url": "https://www.fitchratings.com/entity/ho-chi-minh-city-power-corporation-97012847",
         "ratings": [
           {
             "rating": "WD",
