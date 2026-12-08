@@ -1166,24 +1166,6 @@
         "has_more_ratings": false
       },
       {
-        "entity_name": "Southern Power Corporation",
-        "entity_type": "",
-        "entity_id": "97062655",
-        "entity_url": "https://www.fitchratings.com/entity/southern-power-corporation-97062655",
-        "ratings": [
-          {
-            "rating": "WD",
-            "rating_type": "Long Term Issuer Default Rating",
-            "action": "Withdrawn",
-            "date": "07-Sep-2026",
-            "date_iso": "2026-09-07",
-            "outlook_watch": ""
-          }
-        ],
-        "view": "data",
-        "has_more_ratings": false
-      },
-      {
         "entity_name": "Ho Chi Minh City Power Corporation",
         "entity_type": "",
         "entity_id": "97012847",
@@ -1202,10 +1184,28 @@
         "has_more_ratings": false
       },
       {
-        "entity_name": "Northern Power Corporation",
+        "entity_name": "Southern Power Corporation",
         "entity_type": "",
-        "entity_id": "97068875",
-        "entity_url": "https://www.fitchratings.com/entity/vietnam-electricity-northern-power-corporation-97068875",
+        "entity_id": "97062655",
+        "entity_url": "https://www.fitchratings.com/entity/southern-power-corporation-97062655",
+        "ratings": [
+          {
+            "rating": "WD",
+            "rating_type": "Long Term Issuer Default Rating",
+            "action": "Withdrawn",
+            "date": "07-Sep-2026",
+            "date_iso": "2026-09-07",
+            "outlook_watch": ""
+          }
+        ],
+        "view": "data",
+        "has_more_ratings": false
+      },
+      {
+        "entity_name": "Hanoi Power Corporation",
+        "entity_type": "",
+        "entity_id": "96894665",
+        "entity_url": "https://www.fitchratings.com/entity/hanoi-power-corporation-96894665",
         "ratings": [
           {
             "rating": "BB+",
@@ -1220,10 +1220,10 @@
         "has_more_ratings": false
       },
       {
-        "entity_name": "Hanoi Power Corporation",
+        "entity_name": "Northern Power Corporation",
         "entity_type": "",
-        "entity_id": "96894665",
-        "entity_url": "https://www.fitchratings.com/entity/hanoi-power-corporation-96894665",
+        "entity_id": "97068875",
+        "entity_url": "https://www.fitchratings.com/entity/vietnam-electricity-northern-power-corporation-97068875",
         "ratings": [
           {
             "rating": "BB+",
