@@ -1,6 +1,6 @@
 ﻿bloomberg_ticker,ticker,Fiin_xhtn,Fiin_ngay,VIS_xhtn,VIS_ngay,SGR_xhtn,SGR_ngay,TMR_xhtn,TMR_ngay,SNI_xhtn,SNI_ngay,Fitch_xhtn,Fitch_ngay,so_agency,to_chuc_duoc_cham,ghi_chu
 VIC VM Equity,VIC,A-,25/09/2026,,,,,,,,,,,1,Tập đoàn Vingroup - Công ty CP,
-VHM VM Equity,VHM,A,05/06/2026,,,AA+,11/12/2026,,,,,,,2,Công ty Cổ phần Vinhomes ↺,SGR: chi co XH cong cu no
+VHM VM Equity,VHM,A,05/06/2026,,,AA+,17/12/2026,,,,,,,2,Công ty Cổ phần Vinhomes ↺,SGR: chi co XH cong cu no
 GAS VM Equity,GAS,,,,,,,,,,,BB+,20/11/2026,1,PetroVietnam Gas Joint Stock Corporation,
 HPG VM Equity,HPG,,,,,,,,,,,,,0,,
 BCM VM Equity,BCM,,,A,24/07/2026,,,,,,,,,1,Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex - CTCP,
@@ -63,7 +63,7 @@ AST VM Equity,AST,,,,,,,,,,,,,0,,
 TNG VH Equity,TNG,,,,,,,,,,,,,0,,
 TCM VM Equity,TCM,,,,,,,,,,,,,0,,
 STK VM Equity,STK,,,,,,,,,,,,,0,,
-CII VM Equity,CII,,,,,A+,11/12/2026,,,,,,,1,Công ty Cổ phần Đầu tư Hạ tầng Kỹ thuật TPHCM (CII) ↺,SGR: chi co XH cong cu no
+CII VM Equity,CII,,,,,,,,,,,,,0,,
 HBC VU Equity,HBC,,,,,,,,,,,,,0,,
 NVB VH Equity,NVB,,,,,,,,,,,,,0,,
 VJC VM Equity,VJC,,,,,,,,,,,,,0,,
@@ -122,7 +122,7 @@ VPX VM Equity,VPX,,,A,20/10/2026,,,,,,,,,1,Công ty Cổ phần Chứng khoán V
 HCM VM Equity,HCM,,,,,,,,,,,,,0,,
 SHS VH Equity,SHS,,,A,02/10/2026,,,,,,,,,1,Công ty Cổ phần Chứng khoán Sài Gòn - Hà Nội,
 FTS VM Equity,FTS,,,,,,,,,,,,,0,,
-BSI VM Equity,BSI,,,A+,17/06/2026,,,,,,,,,1,Công ty Cổ phần Chứng khoán BIDV,
+BSI VM Equity,BSI,,,A+,17/12/2026,,,,,,,,,1,Công ty Cổ phần Chứng khoán BIDV,
 BVS VH Equity,BVS,,,,,,,,,,,,,0,,
 QNS VU Equity,QNS,,,,,,,,,,,,,0,,
 VHC VM Equity,VHC,,,,,,,,,,,,,0,,
@@ -156,7 +156,7 @@ BVB VU Equity,BVB,,,,,,,,,,,B+,25/06/2026,1,Viet Capital Commercial Joint Stock 
 NAB VM Equity,NAB,A-,16/09/2026,,,,,,,,,B+,25/02/2026,2,Ngân hàng Thương mại Cổ phần Nam Á,
 VPI VM Equity,VPI,BB+,15/04/2026,,,,,,,,,,,1,Công ty Cổ phần Phát triển Bất động sản Văn Phú,
 VC3 VH Equity,VC3,,,,,,,,,,,,,0,,
-KHG VM Equity,KHG,,,,,,,,,,,,,0,,
+KHG VM Equity,KHG,,,,,BBB-,16/12/2026,,,,,,,1,Công ty Cổ phần Tập đoàn Khải Hoàn Land ↺,
 SCR VM Equity,SCR,,,,,,,,,,,,,0,,
 AGG VM Equity,AGG,BBB-,30/11/2022,,,,,,,,,,,1,Công ty Cổ phần Đầu tư và Phát triển Bất động sản An Gia,
 TIG VH Equity,TIG,,,,,,,,,,,,,0,,
