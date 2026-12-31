@@ -1,6 +1,6 @@
 ﻿bloomberg_ticker,ticker,Fiin_xhtn,Fiin_ngay,VIS_xhtn,VIS_ngay,SGR_xhtn,SGR_ngay,TMR_xhtn,TMR_ngay,SNI_xhtn,SNI_ngay,Fitch_xhtn,Fitch_ngay,so_agency,to_chuc_duoc_cham,ghi_chu
 VIC VM Equity,VIC,A-,25/09/2026,,,,,,,,,,,1,Tập đoàn Vingroup - Công ty CP,
-VHM VM Equity,VHM,A,05/06/2026,,,AA+,28/12/2026,,,,,,,2,Công ty Cổ phần Vinhomes ↺,SGR: chi co XH cong cu no
+VHM VM Equity,VHM,A,05/06/2026,,,,,,,,,,,1,Công ty Cổ phần Vinhomes,
 GAS VM Equity,GAS,,,,,,,,,,,BB+,20/11/2026,1,PetroVietnam Gas Joint Stock Corporation,
 HPG VM Equity,HPG,,,,,,,,,,,,,0,,
 BCM VM Equity,BCM,,,A,24/07/2026,,,,,,,,,1,Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex - CTCP,
@@ -63,7 +63,7 @@ AST VM Equity,AST,,,,,,,,,,,,,0,,
 TNG VH Equity,TNG,,,,,,,,,,,,,0,,
 TCM VM Equity,TCM,,,,,,,,,,,,,0,,
 STK VM Equity,STK,,,,,,,,,,,,,0,,
-CII VM Equity,CII,,,,,,,,,,,,,0,,
+CII VM Equity,CII,,,,,AA-,30/12/2026,,,,,,,1,Công ty Cổ phần Đầu tư Hạ tầng Kỹ thuật TPHCM (CII) ↺,SGR: chi co XH cong cu no
 HBC VU Equity,HBC,,,,,,,,,,,,,0,,
 NVB VH Equity,NVB,,,,,,,,,,,,,0,,
 VJC VM Equity,VJC,,,,,BBB+,29/12/2026,,,,,,,1,Công ty Cổ phần Hàng Không VIETJET (VIETJET AIR) ↺,SGR: chi co XH cong cu no
@@ -168,7 +168,7 @@ HUT VH Equity,HUT,,,BBB+,10/12/2026,,,,,,,,,1,Công ty Cổ phần Tasco,
 C4G VU Equity,C4G,,,,,,,,,,,,,0,,
 BCG VM Equity,BCG,BB,28/06/2022,,,,,,,,,,,1,Công ty Cổ phần Tập đoàn Bamboo Capital,
 IMP VM Equity,IMP,,,,,,,,,,,,,0,,
-VDS VM Equity,VDS,BB+,01/08/2023,,,,,,,,,,,1,Công ty Cổ phần Chứng khoán Rồng Việt,
+VDS VM Equity,VDS,BB+,01/08/2023,,,BBB,31/12/2026,,,,,,,2,Công ty Cổ phần Chứng khoán Rồng Việt (VDS) ↺,
 AGR VM Equity,AGR,,,,,,,,,,,,,0,,
 MPC VU Equity,MPC,,,,,,,,,,,,,0,,
 VGT VU Equity,VGT,,,,,,,,,,,,,0,,
